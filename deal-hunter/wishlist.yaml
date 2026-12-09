@@ -1,0 +1,44 @@
+# YOUR SHOPPING LIST. Edit this file, then restart the bot.
+#
+# For each item:
+#   name         what it is (also used as a keyword if you give no keywords)
+#   description  tell the AI what you want in plain words (specs, style, must-haves)
+#   max_price    your budget in rupees (deals a bit above it are dropped)
+#   keywords     words a deal must contain to even be checked. This is the free filter that
+#                saves your AI quota. Any ONE entry may match; every word inside an entry
+#                must be present. Plurals are handled automatically.
+#   exclude      words that disqualify a deal (cases, covers, refurbished...)
+#   images       1-3 example photos (jpg/png, under 4 MB) saved in the images/ folder
+#   min_confidence  optional, 0-100, overrides the global MIN_CONFIDENCE for this item
+#   enabled      set to false to pause an item without deleting it
+#
+# The three below are EXAMPLES. Replace them with your own.
+
+items:
+  - name: Wireless earbuds
+    description: >
+      True wireless earbuds or a neckband for daily use and calls. Bluetooth 5+, at least
+      20 hours total battery with the case, decent mic. Brands like boAt, Noise, realme,
+      OnePlus, Redmi are all fine. No wired earphones, no cases/ear tips only.
+    max_price: 1200
+    keywords: [earbuds, tws, airdopes, neckband, buds]
+    exclude: [case cover, ear tips, wired, refurbished]
+    images: []   # e.g. [images/earbuds1.jpg, images/earbuds2.jpg]
+
+  - name: Mechanical keyboard
+    description: >
+      Compact (60% / 65% / 75% / TKL) mechanical keyboard, hot-swappable or at least blue/red/brown
+      switches. Wired or wireless is fine. Not a membrane keyboard.
+    max_price: 2500
+    keywords: [mechanical keyboard, hot-swappable keyboard, "60% keyboard", "75% keyboard"]
+    exclude: [keycap set only, wrist rest, membrane]
+    images: []
+
+  - name: Laptop backpack
+    description: >
+      Backpack that fits a 15.6 inch laptop, padded, water resistant, at least 25L. Plain/dark
+      colours preferred. Brands like Wildcraft, Skybags, American Tourister, Safari, Lavie are fine.
+    max_price: 700
+    keywords: [laptop backpack, backpack]
+    exclude: [kids, school bag cartoon, trolley]
+    images: []

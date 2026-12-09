@@ -1,0 +1,54 @@
+# FREE hosting option: GitHub Actions runs one scan every ~15 minutes (no server needed).
+# Use a PRIVATE repo. Add these under Settings > Secrets and variables > Actions > Secrets:
+#   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, LLM_API_KEY
+# and under Variables (optional): LLM_PROVIDER (gemini/grok), LLM_MODEL
+#
+# Notes: GitHub may delay scheduled runs by several minutes, and the shortest allowed interval is 5 min.
+# Some sites (Reddit especially) may block GitHub's IP ranges. If a source keeps failing, remove it or
+# run the bot on your own machine instead.
+name: scan-deals
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch: {}
+
+concurrency:
+  group: scan-deals
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      # keep the "already seen" database between runs
+      - name: Restore seen-deals DB
+        uses: actions/cache/restore@v4
+        with:
+          path: seen.db
+          key: seen-db-${{ github.run_id }}
+          restore-keys: seen-db-
+
+      - name: Scan
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'gemini' }}
+          LLM_MODEL: ${{ vars.LLM_MODEL || 'gemini-2.5-flash-lite' }}
+          SEND_STARTUP_MESSAGE: "0"
+        run: python main.py --once
+
+      - name: Save seen-deals DB
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: seen.db
+          key: seen-db-${{ github.run_id }}
