@@ -14,31 +14,84 @@
 #
 # The three below are EXAMPLES. Replace them with your own.
 
+
+# YOUR SHOPPING LIST. Edit this file, then restart the bot.
+
 items:
-  - name: Wireless earbuds
+  - name: Power Bank 10000mAh+
     description: >
-      True wireless earbuds or a neckband for daily use and calls. Bluetooth 5+, at least
-      20 hours total battery with the case, decent mic. Brands like boAt, Noise, realme,
-      OnePlus, Redmi are all fine. No wired earphones, no cases/ear tips only.
-    max_price: 1200
-    keywords: [earbuds, tws, airdopes, neckband, buds]
-    exclude: [case cover, ear tips, wired, refurbished]
-    images: []   # e.g. [images/earbuds1.jpg, images/earbuds2.jpg]
+      Portable power bank with a minimum capacity of 10000mAh. Should support
+      reliable charging for smartphones, preferably with USB-A and/or USB-C output.
+      Compact and from a reasonably reputed brand. Brands like Xiaomi, Redmi,
+      Ambrane, Portronics, Stuffcool, URBN and boAt are acceptable.
+      Must be brand new. Higher capacity (20000mAh) is welcome if within budget.
+    max_price: 300
+    keywords: [power bank, 10000mah, 20000mah, portable charger]
+    exclude: [power bank case, pouch, cable only, refurbished, dummy]
 
-  - name: Mechanical keyboard
+  - name: Beginner Guitar
     description: >
-      Compact (60% / 65% / 75% / TKL) mechanical keyboard, hot-swappable or at least blue/red/brown
-      switches. Wired or wireless is fine. Not a membrane keyboard.
-    max_price: 2500
-    keywords: [mechanical keyboard, hot-swappable keyboard, "60% keyboard", "75% keyboard"]
-    exclude: [keycap set only, wrist rest, membrane]
-    images: []
+      Beginner-friendly guitar suitable for someone learning to play.
+      Prefer an acoustic guitar, preferably a 6-string steel-string model.
+      Should have decent build quality, comfortable action and good tuning stability.
+      Brands like Yamaha, Kadence, Juarez, Vault and Intern are acceptable.
+      Complete guitar preferred over accessories or individual parts.
+    max_price: 1500
+    keywords: [acoustic guitar, beginner guitar, guitar, 6 string guitar]
+    exclude: [guitar strings, guitar bag, guitar cover, guitar pick, tuner only,
+      guitar stand, electric guitar accessories, refurbished]
 
-  - name: Laptop backpack
+  - name: Black or Dark Brown Leather Jacket
     description: >
-      Backpack that fits a 15.6 inch laptop, padded, water resistant, at least 25L. Plain/dark
-      colours preferred. Brands like Wildcraft, Skybags, American Tourister, Safari, Lavie are fine.
-    max_price: 700
-    keywords: [laptop backpack, backpack]
-    exclude: [kids, school bag cartoon, trolley]
-    images: []
+      Stylish men's leather jacket in black or dark brown. Looking for a cool,
+      fashionable everyday streetwear look rather than a formal jacket.
+      Prefer minimal designs, biker jackets, racer jackets or classic leather
+      jacket silhouettes. Faux leather or genuine leather is acceptable.
+      Should have a good fit and decent material quality.
+    max_price: 2000
+    keywords: [leather jacket, faux leather jacket, biker jacket, men's jacket,
+      PU leather jacket]
+    exclude: [women, kids, jacket cover, leather conditioner, leather patches,
+      jacket accessories, used, damaged]
+
+  - name: Fashion Sneakers
+    description: >
+      Stylish casual sneakers for men, intended for everyday fashion and casual
+      outfits rather than running or sports performance. Prefer Nike, Adidas or
+      Comet, but other reputed brands are acceptable if the design is attractive.
+      Minimal, versatile designs in neutral or wearable colours are preferred.
+      Comfortable for regular walking and daily wear. Avoid overly sporty running
+      shoe designs.
+    max_price: 3000
+    keywords: [Nike sneakers, Adidas sneakers, Comet sneakers, casual sneakers,
+      lifestyle shoes, men's sneakers, fashion sneakers]
+    exclude: [running shoes, football shoes, cricket shoes, basketball shoes,
+      shoe accessories, shoe cleaner, shoe laces, used, refurbished]
+
+  - name: Minimal Metal Chain for Men
+    description: >
+      Simple, minimal metal chain for men with absolutely no pendant.
+      Prefer stainless steel or a similar durable metal with a clean silver
+      or subtle metallic finish. Suitable for everyday wear. No flashy designs,
+      large links or decorative elements. A plain chain only.
+    max_price: 150
+    keywords: [men's chain, metal chain, stainless steel chain, silver chain,
+      chain necklace, mens necklace]
+    exclude: [pendant, locket, gold plated, combo, chain set, women,
+      kids, bracelet, anklet]
+
+  - name: Minimal Everyday Hoodie
+    description: >
+      Comfortable men's hoodie with a minimal, clean design and no loud graphics
+      or oversized logos. Prefer black or darker pastel shades such as muted
+      sage, dusty blue, charcoal, muted lavender or similar colours.
+      Prefer reputed fashion brands like H&M, Zara, Uniqlo, Bewakoof,
+      The Souled Store, Westside or similar brands.
+      Should have comfortable fabric, a good fit and be suitable for everyday
+      casual wear. Pullover or zip-up styles are acceptable.
+    max_price: 1000
+    keywords: [men's hoodie, hoodie, H&M hoodie, Zara hoodie, sweatshirt,
+      pullover hoodie, oversized hoodie]
+    exclude: [women, kids, hoodie dress, hoodie strings, hoodie only print,
+      hoodie cover, used, refurbished]
+
