@@ -1,28 +1,22 @@
 # WHERE THE BOT LOOKS FOR DEALS.
 #
-# Why feeds and not Amazon/Flipkart directly: the big shops block bots quickly and their pages change
-# constantly. Deal communities already catch loot deals and price errors within minutes, so we watch them.
-#
 # Source types:
 #   rss       any RSS/Atom feed URL
 #   telegram  a PUBLIC Telegram deal channel (we read its web preview at t.me/s/<channel>)
-#
-# NOTE: I could not test these live URLs from where I built the project. Open each feed URL in your
-# browser once; if it shows XML/posts it works. If a source keeps failing, the log will say so,
-# and the others carry on.
 
 sources:
-  - name: Desidime
-    type: rss
-    url: https://www.desidime.com/new.atom
-
-  - name: r/dealsindia
-    type: rss
-    url: https://www.reddit.com/r/dealsindia/new/.rss
-
-  # Add public Telegram deal channels you already follow (use the name from t.me/<channel>).
-  # Remove "enabled: false" and replace the channel name to turn this on.
-  - name: My Telegram deals channel
+  - name: LootDeals Telegram
     type: telegram
-    channel: replace_with_channel_name
-    enabled: false
+    channel: lootdealz
+
+  - name: Fastloots
+    type: telegram
+    channel: fastloots_offer
+
+  - name: CashKaro Official
+    type: telegram
+    channel: CKoffers
+
+  - name: LOOT DEALS Festival
+    type: telegram
+    channel: LootDealsFestival

@@ -14,7 +14,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # Quick presets so you only need to set LLM_PROVIDER + LLM_API_KEY.
 # Model names change often: override with LLM_MODEL if one stops working.
 PRESETS = {
-    "gemini": {"model": "gemini-2.5-flash-lite"},
+    "gemini": {"model": "gemini-3.5-flash-lite"},
     "grok": {"base_url": "https://api.x.ai/v1", "model": "grok-3-mini"},
     "openrouter": {"base_url": "https://openrouter.ai/api/v1", "model": "x-ai/grok-3-mini:free"},
     "openai_compat": {},  # bring your own LLM_BASE_URL + LLM_MODEL
